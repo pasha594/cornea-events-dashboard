@@ -1,14 +1,14 @@
 {
   "feed": "https://fire-api-prod.web.app/events.atom",
-  "updated_at": "2026-12-22T04:21:39Z",
-  "total": 1745,
+  "updated_at": "2026-12-22T11:52:42Z",
+  "total": 1746,
   "oldest": "2026-11-09T21:51:45.785642Z",
-  "newest": "2026-12-22T00:51:54.131292Z",
+  "newest": "2026-12-22T05:51:01.732644Z",
   "months": [
     {
       "month": "2026-12",
       "file": "events/2026-12.json",
-      "count": 552
+      "count": 553
     },
     {
       "month": "2026-11",
